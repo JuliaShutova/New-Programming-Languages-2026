@@ -1,8 +1,5 @@
 #!/usr/bin/env bash
 # Шпаргалка команд запуска всех 20 программ в GitHub Codespaces (Ubuntu Linux)
-
-echo "Запускайте нужную секцию по одной (скопируйте блок в терминал Codespaces):"
-cat << 'EOF'
 # 1.1 Rust:
 cd 1_threads/task_1_rust && rustc main.rs && ./main
 
